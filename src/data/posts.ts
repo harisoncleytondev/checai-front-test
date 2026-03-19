@@ -1,0 +1,73 @@
+import type { Post } from "../types/post-types";
+
+export const posts: Post[] = [
+  {
+    id: 1,
+    name: "Carlos Souza",
+    username: "@carlos",
+    avatar: "https://i.pravatar.cc/150?img=3",
+    text: "Beber chá de erva doce cura dengue em 24 horas. Compartilhe!",
+    image: "https://iili.io/qj5gvdx.png",
+    comments: [
+      { id: 1, user: "Marina", text: "Isso é verdade?" },
+      { id: 2, user: "João", text: "Nunca ouvi falar disso." },
+    ],
+  },
+  {
+    id: 2,
+    name: "Prefeitura",
+    username: "@prefeitura",
+    avatar: "https://i.pravatar.cc/150?img=5",
+    text: "Eliminar água parada é essencial para combater a dengue.",
+    image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d",
+    comments: [{ id: 1, user: "Ana", text: "Informação muito importante!" }],
+  },
+  {
+    id: 3,
+    name: "Marcos Lima",
+    username: "@marcoslima",
+    avatar: "https://i.pravatar.cc/150?img=10",
+    text: "Nova pesquisa confirma que caminhar 30 minutos por dia melhora o humor.",
+    image: "https://images.unsplash.com/photo-1554284126-8fc3c5e2eea3",
+    comments: [{ id: 1, user: "Patrícia", text: "Vou começar amanhã!" }],
+  },
+  {
+    id: 4,
+    name: "Saúde Global",
+    username: "@saudeglobal",
+    avatar: "https://i.pravatar.cc/150?img=7",
+    text: "Consumir chocolate diariamente prolonga a vida em 20 anos.",
+    image: "https://iili.io/qj5QwUF.png",
+    comments: [
+      { id: 1, user: "Lucas", text: "Isso parece mentira..." },
+      { id: 2, user: "Fernanda", text: "Que bom seria!" },
+    ],
+  },
+  {
+    id: 5,
+    name: "Prefeitura de São Paulo",
+    username: "@prefsp",
+    avatar: "https://i.pravatar.cc/150?img=15",
+    text: "Programa de incentivo à leitura nas escolas inicia neste mês.",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    comments: [{ id: 1, user: "João", text: "Ótima iniciativa!" }],
+  },
+  {
+    id: 6,
+    name: "Tecnologia Hoje",
+    username: "@techhoje",
+    avatar: "https://i.pravatar.cc/150?img=20",
+    text: "Nova vacina milagrosa promete curar todas as doenças.",
+    image: "https://images.unsplash.com/photo-1588776814546-fc6dcdf63ff7",
+    comments: [{ id: 1, user: "Clara", text: "Isso não existe..." }],
+  },
+  {
+    id: 7,
+    name: "Museu de Arte",
+    username: "@museuarte",
+    avatar: "https://i.pravatar.cc/150?img=12",
+    text: "Exposição internacional de arte moderna estará aberta ao público neste sábado.",
+    image: "https://images.unsplash.com/photo-1549887534-9c8e2fa0d6b5",
+    comments: [{ id: 1, user: "Ana", text: "Mal posso esperar para visitar!" }],
+  },
+];
