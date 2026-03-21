@@ -58,7 +58,7 @@ export const posts: Post[] = [
     username: "@techhoje",
     avatar: "https://i.pravatar.cc/150?img=20",
     text: "Nova vacina milagrosa promete curar todas as doenças.",
-    image: "https://images.unsplash.com/photo-1588776814546-fc6dcdf63ff7",
+    image: "https://raw.githubusercontent.com/williamdev20/chec-ai-alpha-v2/refs/heads/main/assets/cartaz-pandemia.jpeg",
     comments: [{ id: 1, user: "Clara", text: "Isso não existe..." }],
   },
   {
